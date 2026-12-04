@@ -1,0 +1,11 @@
+{"id": "cap-01", "kind": "anchor", "source": "CLIFF", "at": 64001, "data": {"ref": "A11", "boot": 114, "tick": 65528, "utcUs": 64000000, "errorUs": 600}}
+{"id": "cap-02", "kind": "anchor", "source": "BASIN", "at": 64002, "data": {"ref": "B19", "boot": 52, "tick": 8003, "utcUs": 64000000, "errorUs": 50}}
+{"id": "cap-03", "kind": "pulse", "source": "BASIN", "at": 64230, "data": {"boot": 52, "tick": 8226, "seq": 201, "channel": "reference"}}
+{"id": "cap-04", "kind": "pulse", "source": "BASIN", "at": 64231, "data": {"boot": 52, "tick": 8228, "seq": 202, "channel": "reference"}}
+{"id": "cap-05", "kind": "pulse", "source": "CLIFF", "at": 64323, "data": {"boot": 114, "tick": 216, "seq": 726, "channel": "north"}}
+{"id": "cap-06", "kind": "pulse", "source": "RIM", "at": 64324, "data": {"boot": 6, "tick": 167, "seq": 700, "channel": "north"}}
+{"id": "cap-07", "kind": "boot", "source": "RIM", "at": 64425, "data": {"boot": 7, "previous": 6}}
+{"id": "cap-08", "kind": "reserve", "source": "DESK", "at": 68526, "data": {"work": "follow-up-x", "emitter": "FLASH-N", "recorders": ["CLIFF", "BASIN"], "earliestMs": 82000, "latestMs": 100000, "lengthMs": 5000}}
+{"id": "cap-09", "kind": "busy", "source": "BASIN", "at": 68927, "data": {"startMs": 85000, "endMs": 97000, "reason": "例行校时"}}
+{"id": "cap-10", "kind": "anchor", "source": "CLIFF", "at": 73245, "data": {"ref": "A12", "boot": 114, "tick": 472, "utcUs": 64480000, "errorUs": 75}}
+{"id": "cap-11", "kind": "anchor", "source": "CLIFF", "at": 96258, "data": {"ref": "A12R", "replaces": "A12", "boot": 114, "tick": 472, "utcUs": 64480800, "errorUs": 75}}

@@ -1,0 +1,49 @@
+{
+  "recorders": [
+    {
+      "id": "CLIFF",
+      "modulus": 65536,
+      "tickUs": 1000,
+      "driftPpm": 1800
+    },
+    {
+      "id": "BASIN",
+      "modulus": 4294967296,
+      "tickUs": 1000,
+      "driftPpm": 110
+    },
+    {
+      "id": "RIM",
+      "modulus": 65536,
+      "tickUs": 1000,
+      "driftPpm": 1900
+    }
+  ],
+  "emitters": [
+    {
+      "id": "FLASH-N",
+      "channels": [
+        "north",
+        "reference"
+      ],
+      "windowsMs": [
+        [
+          80000,
+          89000
+        ],
+        [
+          91000,
+          106000
+        ]
+      ]
+    }
+  ],
+  "requirements": {
+    "minStations": 2,
+    "propagationUs": [
+      0,
+      1400
+    ],
+    "retakeByMs": 106000
+  }
+}
